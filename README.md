@@ -1,2 +1,2 @@
 # borradorOS
-un mini sistema operativo hecho con python en desarrollo (con amor)
+Un sistema operativo pensado para hacer que tus proyectos no esten perdidos todavia esta en desarrollo con mucho amor y cariño 
